@@ -7,7 +7,7 @@
 
 I build AI-native products and run them in production, with paying clients. I direct a team of AI agents that specs, builds, reviews and ships software. My job is to decide, measure and correct.
 
-**[See how the system works](https://www.fercontreras.com/system)** · [Portfolio](https://www.fercontreras.com) · [LinkedIn](https://www.linkedin.com/in/fercreek) · [Contreras Code](https://contrerascode.com/)
+**[See how the system works](https://www.fercontreras.com/system)** · [From my first commit to competition day](https://blog.fercontreras.com/en/posts/del-primer-commit-al-dia-de-competencia/) · [Portfolio](https://www.fercontreras.com) · [LinkedIn](https://www.linkedin.com/in/fercreek) · [Contreras Code](https://contrerascode.com/)
 
 ## Products in production
 
