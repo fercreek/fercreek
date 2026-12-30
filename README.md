@@ -1,51 +1,41 @@
-# Fernando Contreras · Agentic AI Architect
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img alt="Fernando Contreras, Agentic AI Architect. I build AI-native products and run them in production." src="assets/hero-light.svg" width="100%">
+</picture>
 
-I build AI-native products and run them in production, with paying clients.
+<br>
 
-The product I work on most these days is the one that builds the others: a team of AI agents that I direct, measure and correct every day.
+I build AI-native products and run them in production, with paying clients. I direct a team of AI agents that specs, builds, reviews and ships software. My job is to decide, measure and correct.
 
-**[See how the system works → fercontreras.com/system](https://www.fercontreras.com/system)**
+**[See how the system works](https://www.fercontreras.com/system)** · [Portfolio](https://www.fercontreras.com) · [LinkedIn](https://www.linkedin.com/in/fercreek) · [Contreras Code](https://contrerascode.com/)
 
----
+## Products in production
 
-### The system, as of October 8, 2026
-
-| Layer | What it does | Today |
+| Product | What it solves | Built with |
 |---|---|---|
-| **Agents** | 16 specialists I wrote: an analyst, a risk reviewer, an infra monitor, one orchestrator per product | 734 agent launches in the last 30 days, 168 of them to these 16 and the rest to general-purpose agents |
-| **Skills** | Written procedures an agent loads on demand: specs, deploys, QA, client messages | 102 |
-| **Guardrails** | Hooks that stop a risky action before it runs | 26 hooks. 74 of 812 launch attempts were stopped in the last 30 days |
-| **Board** | A local dashboard where every session reports, and where I answer pending decisions with clicks | 21 automated checks |
-| **Memory** | Every mistake becomes a written lesson with a 10-second way to check it | 380 lessons across 9 repos |
+| **[Studio Link](https://studiolink.online/)** | Dance and sports academies run billing, attendance and WhatsApp in one place | Ruby on Rails |
+| **[Dance Leveling](https://danceleveling.com/)** | Live judging for Jack & Jill dance competitions | TypeScript, Rust |
+| **[Vayla](https://www.vayla.dance/)** | Real-time judge scoring for dance and gymnastics events | Ruby on Rails |
+| **[Litebox Parcel](https://www.liteboxparcel.com/)** | Cross-border parcels: quoting, onboarding, payments | Ruby on Rails |
 
-**How it improves.** A mistake becomes a lesson. A lesson that keeps repeating becomes a skill. Skills that travel together become an agent. I approve each step; nothing promotes itself.
+## The system behind them
 
----
+| Layer | What it does | December 30, 2026 |
+|---|---|---|
+| **Agents** | Specialists with one job each: risk reviewer, numbers controller, one per product | 47 |
+| **Skills** | Written procedures an agent loads when the task needs them | 182 |
+| **Memory** | Each mistake becomes a written lesson that agents search before they touch that area | 1,148 lessons |
 
-### What it runs
+A mistake becomes a lesson. A lesson that repeats becomes a skill or a guardrail. I approve what ships.
 
-* **[Studio Link](https://studiolink.online/)**: SaaS for dance and sports academies. Billing, attendance, WhatsApp communication, automated reports.
-* **[Vayla](https://www.vayla.dance/)**: real-time judge scoring for live competitions, dance and gymnastics.
-* **[Litebox Parcel](https://www.liteboxparcel.com/)**: cross-border parcel platform. Quoting, onboarding, payments.
-* **Cargo Control**: logistics control for a McAllen to Monterrey operation. Telegram bot, OCR scanning, QR labels.
+## Public code
 
----
+- **[focus-adhd](https://github.com/fercreek/focus-adhd)**: Claude Code answers that scale with your decisions, not with the agent's effort.
+- **[clash-pro](https://github.com/fercreek/clash-pro)**: run 1v1 dance improvisation battles from a phone. [Live](https://clash-pro.vercel.app)
+- **[loop-video-maker](https://github.com/fercreek/loop-video-maker)**: 60-minute videos rendered on your own machine.
 
-### Open source
-
-* **[focus-adhd](https://github.com/fercreek/focus-adhd)**: ADHD-friendly responses for Claude Code. Length scales with your decisions, not the agent's effort.
-* **[Encontreras](https://github.com/fercreek/encontreras)**: agentic lead pipeline that runs on your own machine.
-
----
-
-### Beyond the code
+## Beyond the code
 
 2x National Bachata Champion and crypto trader. I bring a performer's rhythm and a trader's risk management to engineering.
 
----
-
-### Connect
-
-* [fercontreras.com](https://www.fercontreras.com)
-* [LinkedIn](https://www.linkedin.com/in/fercreek)
-* [Contreras Code](https://contrerascode.com/), my digitalization and automation studio
+<sub>Monterrey, Mexico · Older repos are archived on purpose: they are where I learned.</sub>
