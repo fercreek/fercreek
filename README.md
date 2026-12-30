@@ -1,4 +1,4 @@
-# Fernando Castañeda · Agentic AI Architect
+# Fernando Contreras · Agentic AI Architect
 
 I build AI-native products and run them in production, with paying clients.
 
